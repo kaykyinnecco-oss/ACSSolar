@@ -70,9 +70,9 @@ try{
  assert.ok(hybrid&&hybrid.duration>97&&hybrid.duration<98&&hybrid.width===360&&hybrid.height===640&&hybrid.controls&&!hybrid.autoplay);
  results.push('Foto central ampliável, reprodução dos quatro vídeos e híbrido integral com '+hybrid.duration.toFixed(2)+' s em 360 × 640 px.');
  await page.emulateMedia({reducedMotion:'no-preference'});
- await page.locator('.cv-motion').click();assert.equal(await page.locator('.cv-motion').getAttribute('aria-pressed'),'true');
+ assert.equal(await page.locator('.cv-brands button').count(),0);
  await page.locator('.motion-control').click();assert.equal(await page.locator('.motion-control').getAttribute('aria-pressed'),'true');
- results.push('Controles de pausa do banner e dos fabricantes.');
+ results.push('Controle de pausa do banner e ausência do botão nos fabricantes.');
  const invalid=await page.locator('a[href]').evaluateAll(links=>links.map(a=>a.getAttribute('href')).filter(h=>!h||(h.startsWith('#')&&!document.getElementById(h.slice(1)))||(h.startsWith('https://wa.me')&&(!h.startsWith('https://wa.me/5522999185534?text=')||!(new URL(h)).searchParams.get('text')))));
  assert.deepEqual(invalid,[]);
  assert.ok(await page.locator('a[href="tel:+5522999185534"]').count());assert.ok(await page.locator('a[href="mailto:acsolar@terra.com.br"]').count());

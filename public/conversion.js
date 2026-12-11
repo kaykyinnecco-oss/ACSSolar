@@ -1,23 +1,5 @@
 import { record } from './tracking-config.js';
 
-const brandStrip = document.querySelector('.cv-brands');
-if (brandStrip) {
-  const button = /** @type {HTMLButtonElement} */ (brandStrip.querySelector('.cv-motion'));
-  const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let paused = false;
-  function applyMotion() {
-    const animated = !preference.matches;
-    brandStrip.classList.toggle('is-animated', animated);
-    brandStrip.classList.toggle('is-paused', paused);
-    button.hidden = !animated;
-    button.setAttribute('aria-pressed', String(paused));
-    button.setAttribute('aria-label', paused ? 'Retomar animação dos fabricantes' : 'Pausar animação dos fabricantes');
-  }
-  button.addEventListener('click', () => { paused = !paused; applyMotion(); });
-  preference.addEventListener('change', applyMotion);
-  applyMotion();
-}
-
 const form = document.querySelector('#form-orcamento');
 if (form instanceof HTMLFormElement) {
   const name = /** @type {HTMLInputElement} */ (form.elements.namedItem('nome'));
@@ -101,5 +83,6 @@ document.addEventListener('click', (event) => {
 });
 document.addEventListener('acs:simulator', () => record('simulator_interaction'));
 record('page_view');
+
 
 

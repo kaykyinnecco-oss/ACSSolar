@@ -20,7 +20,6 @@ export function manufacturers() {
   return `<section class="cv-brands" aria-labelledby="fabricantes-titulo"><div class="wrap"><div class="cv-brands-heading">
     <div><h2 id="fabricantes-titulo">Tecnologia dos grandes fabricantes do mercado.</h2>
     <p>Equipamentos selecionados para oferecer qualidade, eficiência e confiabilidade em cada projeto.</p></div>
-    <button class="cv-motion" type="button" aria-label="Pausar animação dos fabricantes" aria-pressed="false" hidden><span class="cv-control-icon" aria-hidden="true"></span></button>
   </div></div><div class="cv-marquee"><div class="cv-track">${group(false)}${group(true)}</div></div></section>`;
 }
 
