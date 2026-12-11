@@ -1,0 +1,16 @@
+{
+  "data": "2026-12-11T17:27:34.836Z",
+  "versao": "13.8.0",
+  "modo": "mobile",
+  "categorias": {
+    "performance": 100,
+    "accessibility": 100,
+    "seo": 100
+  },
+  "lcpMs": 1578.0819999999999,
+  "cls": 0.0001541928964924719,
+  "tbtMs": 0,
+  "pendencias": [
+    "bf-cache"
+  ]
+}

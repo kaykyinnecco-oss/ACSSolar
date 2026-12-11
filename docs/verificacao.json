@@ -1,0 +1,16 @@
+{
+  "data": "2026-12-11T17:27:32.463Z",
+  "navegador": "159.0.8154.58",
+  "resultados": [
+    "Sem rolagem horizontal nas larguras 320, 360, 375, 390, 414, 430, 768, 1024, 1366, 1440, 1920 px.",
+    "FAQ único no local correto, sem n isolado ou sobreposição entre seções nas larguras verificadas.",
+    "Capturas de página inteira em 1440 × 900 e 390 × 844. Imagens decodificadas pelo Chrome.",
+    "Menu móvel, carrossel de projetos, ampliação, navegação e Escape.",
+    "Simulador por digitação e controle deslizante, CTA com valor atualizado e FAQ.",
+    "Foto central ampliável, reprodução dos quatro vídeos e híbrido integral com 97.27 s em 360 × 640 px.",
+    "Controles de pausa do banner e dos fabricantes.",
+    "Âncoras, links oficiais, mensagens de WhatsApp e contatos conferidos. Zero requisições externas antes do encaminhamento.",
+    "Formulário obrigatório, máscara e mensagem com dados fictícios validados. Navegação ao WhatsApp interceptada localmente.",
+    "Política de privacidade acessível. Nenhum erro de console, JavaScript ou resposta HTTP durante os testes."
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.vercel/
+# Originais de produção ficam no arquivo local da empresa.
+/*.png
+/*.mp4
+/Instalações/
+

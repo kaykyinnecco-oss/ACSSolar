@@ -1,0 +1,2 @@
+{"compilerOptions":{"target":"ES2022","module":"NodeNext","moduleResolution":"NodeNext","allowJs":true,"checkJs":true,"maxNodeModuleJsDepth":0,"noEmit":true,"strict":false,"skipLibCheck":true,"lib":["ES2022","DOM","DOM.Iterable"],"types":["node"]},"include":["public/*.js","src/**/*.mjs","scripts/*.mjs"]}
+
