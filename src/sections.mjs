@@ -41,7 +41,6 @@ function solutions() {
     return `<article class="service">
       <figure class="service-image">
         <img src="media/servico-${image.file}.webp" loading="lazy" decoding="async" width="640" height="432" alt="${image.alt}">
-        ${image.illustrative ? '<figcaption>Imagem ilustrativa</figcaption>' : ''}
       </figure>
       <div class="service-body"><span class="service-icon">${icon(service.icon)}</span>
         <h3>${service.title}</h3><p>${service.text}</p>
